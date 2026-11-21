@@ -19,7 +19,7 @@ export const products: Product[] = [
     description:
       "Goals, tasks, routines and a Finish Mode that keeps you on one thing until it is done. Web app, Android app and a Chrome new-tab extension, with NestMarks built in as your resource library.",
     market: "Global",
-    status: "beta",
+    status: "live",
     url: "https://goalzen.app",
     accent: "#7cf3c4",
   },
@@ -28,9 +28,9 @@ export const products: Product[] = [
     name: "NestMarks",
     tagline: "A private home for the links you want to keep.",
     description:
-      "A bookmark manager built for finding things again: full-text search, nested collections, dead-link checks and AI tidy-ups you approve as a diff. Use the managed service or self-host it.",
+      "A bookmark manager built for finding things again: search, nested folders, notes and dead-link checks, with a saved copy of every page on Pro. Hosted for you, and you can export everything any time.",
     market: "Global",
-    status: "beta",
+    status: "live",
     url: "https://nestmarks.com",
     accent: "#ffb86b",
   },

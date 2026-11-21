@@ -1,0 +1,20 @@
+// amanixlabs.com on Cloudflare (2026-11-21, moved off Vercel): a static-assets-only
+// Worker serving the `next build` static export in out/. No Worker code runs.
+// The two custom domains below own the DNS records in the amanixlabs.com zone
+// (Cloudflare creates them; the old Vercel CNAMEs were deleted 2026-11-21).
+// Deploy: pnpm build && npx wrangler deploy
+{
+  "name": "amanixlabs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "amanixlabs.com", "custom_domain": true },
+    { "pattern": "www.amanixlabs.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
