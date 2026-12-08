@@ -7,6 +7,8 @@ GoalZen, NestMarks, SiteChek and NeelGhuri.
 - [`CHECKLIST.md`](CHECKLIST.md) — launch checklist for this site
 - [`docs/WEBSITE_PROMPT.md`](docs/WEBSITE_PROMPT.md) — reusable prompt for
   iterating on the site with Claude
+- [`docs/DECISIONS.md`](docs/DECISIONS.md) — log of hosting, deploy and repo
+  decisions
 
 ## Stack
 
