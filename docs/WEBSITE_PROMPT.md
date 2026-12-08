@@ -40,8 +40,8 @@ no exclamation marks.
 - [Optional] /letters: yearly founder letters, markdown-driven.
 
 ## Stack & constraints
-- Next.js (App Router, latest), TypeScript, Tailwind CSS v4, deployed on
-  Vercel. No CMS; content lives in typed data files (`lib/products.ts`).
+- Next.js (App Router, latest), TypeScript, Tailwind CSS v4, static export
+  deployed on a Cloudflare Worker. No CMS; content lives in typed data files (`lib/products.ts`).
 - Dark theme by default; design tokens defined in `app/globals.css` as CSS
   variables and mapped via `@theme inline`. Accent: mint #7cf3c4 on ink
   #0b0d12. Fonts: Geist Sans + Geist Mono.
@@ -60,7 +60,7 @@ background, soft per-product accent glows on cards. Avoid stock-SaaS
 gradients and 3D illustrations.
 
 ## Deliverables
-Working code in the existing repo (github.com/amanixlabs/amanixlabs),
+Working code in the existing repo (github.com/amanullah8225/amanixlabs-website),
 committed in small logical commits, `pnpm build` passing, and a short note of
 what changed and what still needs a human decision.
 ```

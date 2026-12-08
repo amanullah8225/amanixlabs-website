@@ -12,14 +12,16 @@ Live dashboard: https://claude.ai/artifact/B45NhPtYJJTgwZy4Hg22UC
 - [x] Connect the Vercel project to the GitHub repo (pushes to `main` deploy) — Claude
 - [x] Link iamanullah.com from the Founder section — Claude
 - [x] Create GitHub org `AmanixLabs` — Aman
-- [x] Create `amanullah8225/amanixlabs` and push — both
+- [x] Create `amanullah8225/amanixlabs` (now `amanixlabs-website`) and push — both
 - [x] Transfer goalzen, neelghuri, site-check, nest-marks, plan repo into the org — Claude
 - [x] Create Vercel project `amanixlabs` — Claude
 - [x] First production deploy (aliased to amanixlabs.com, waiting on DNS) — Aman
 - [x] Install the Vercel GitHub app on the AmanixLabs org so pushes deploy — Aman
-- [ ] Reconnect Git in the Vercel projects for goalzen, neelghuri, site-check after the transfer — both
 - [x] Add amanixlabs.com + www redirect to the Vercel project — Claude
-- [ ] DNS at Cloudflare: `A @ 76.76.21.21`, `CNAME www cname.vercel-dns.com`, proxy off — Aman
+- [x] Move hosting off Vercel to the Cloudflare Worker `amanixlabs` (custom domains own DNS) — Claude
+- [x] Rename repo to `amanullah8225/amanixlabs-website` — Claude
+- [ ] Auto-deploy to Cloudflare on push to `main` (Workers Builds or a GitHub Action) — both
+- [ ] Delete the old Vercel project `amanixlabs` once Cloudflare is confirmed — Aman
 
 ## Content
 - [ ] Confirm product taglines/descriptions in `lib/products.ts` — Aman

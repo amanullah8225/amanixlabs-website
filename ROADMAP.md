@@ -38,7 +38,7 @@ public status page and a human-answered inbox from day one.
 - [ ] Trademark search for "Amanix Labs", "GoalZen", "NestMarks",
       "SiteChek", "NeelGhuri" in BD + USPTO/EUIPO watchlist. Owner: Aman
 - [x] Buy amanixlabs.com. Owner: Aman
-- [ ] Ship amanixlabs.com v1 (this repo) on Vercel. Owner: Claude
+- [x] Ship amanixlabs.com v1 (this repo) on Cloudflare Workers. Owner: Claude
 - [ ] Set up Google Workspace on amanixlabs.com (hello@, founder@, billing@,
       support@ as aliases). Owner: Aman
 - [ ] GitHub organisation `amanixlabs`; transfer goalzen, neelghuri,

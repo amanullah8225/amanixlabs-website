@@ -10,7 +10,7 @@ GoalZen, NestMarks, SiteChek and NeelGhuri.
 
 ## Stack
 
-Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · Vercel
+Next.js 16 (App Router, static export) · TypeScript · Tailwind CSS 4 · Cloudflare Workers
 
 ## Develop
 
@@ -23,4 +23,15 @@ Content lives in [`lib/products.ts`](lib/products.ts) and
 [`app/page.tsx`](app/page.tsx). Design tokens are in
 [`app/globals.css`](app/globals.css).
 
-> **Deploying?** Vercel auto-deploy is currently broken for every AmanixLabs-org repo (Hobby plan + private org repo). See `../VERCEL_MANUAL_DEPLOY.md` for the manual deploy command.
+## Deploy
+
+The site is a static export (`out/`) served by the static-assets-only
+Cloudflare Worker `amanixlabs` (see [`wrangler.jsonc`](wrangler.jsonc)), with
+`amanixlabs.com` and `www.amanixlabs.com` as custom domains. Deploys are
+manual for now:
+
+```bash
+pnpm build && npx wrangler deploy
+```
+
+Repo: [github.com/amanullah8225/amanixlabs-website](https://github.com/amanullah8225/amanixlabs-website)
