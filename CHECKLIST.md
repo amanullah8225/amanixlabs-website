@@ -26,7 +26,7 @@ Live dashboard: https://claude.ai/artifact/B45NhPtYJJTgwZy4Hg22UC
 ## Content
 - [ ] Confirm product taglines/descriptions in `lib/products.ts` — Aman
 - [ ] Decide spelling: SiteCheck (repo) or SiteChek — Aman
-- [ ] Confirm status badges (GoalZen and NestMarks shown as Beta) — Aman
+- [x] Status badges: GoalZen and NestMarks shown as Live (Aman, 2026-12-09: fully live) — Aman
 - [x] Founder paragraph: Aman Ullah — Aman
 - [ ] Set up hello@amanixlabs.com mailbox — Aman
 - [ ] OG image (1200×630) in `public/og.png` — Claude
